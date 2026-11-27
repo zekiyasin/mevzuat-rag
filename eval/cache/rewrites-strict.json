@@ -1,0 +1,306 @@
+{
+  "Deneme süresi en fazla kaç ay olabilir?": {
+    "search_query": "iş sözleşmesinde deneme süresi kaydının azami süresi",
+    "legal_terms": [
+      "deneme süresi",
+      "iş sözleşmesi",
+      "deneme süresi kaydı"
+    ]
+  },
+  "Bir yılını doldurmuş işçi kaç gün yıllık izin hak eder?": {
+    "search_query": "bir yıllık kıdemi bulunan işçinin yıllık ücretli izin süresi",
+    "legal_terms": [
+      "yıllık ücretli izin",
+      "işçi",
+      "kıdem",
+      "izin süresi"
+    ]
+  },
+  "Haftada en fazla kaç saat çalıştırılabilirim?": {
+    "search_query": "işçinin haftalık azami çalışma süresi ve haftalık çalışma süresinin sınırı",
+    "legal_terms": [
+      "çalışma süresi",
+      "haftalık çalışma süresi",
+      "azami çalışma süresi",
+      "işçi"
+    ]
+  },
+  "İşveren beni işten çıkarmadan kaç hafta önce haber vermek zorunda?": {
+    "search_query": "belirsiz süreli iş sözleşmesinin feshinden önce işverenin karşı tarafa bildirim yükümlülüğü ve bildirim süreleri",
+    "legal_terms": [
+      "iş sözleşmesinin feshi",
+      "belirsiz süreli iş sözleşmesi",
+      "bildirim süresi",
+      "süreli fesih",
+      "işveren"
+    ]
+  },
+  "Fazla mesai saatleri için ücret yüzde kaç zamlı ödenir?": {
+    "search_query": "fazla çalışma ücretinin normal çalışma saat ücretine göre yükseltilerek ödenmesi oranı",
+    "legal_terms": [
+      "fazla çalışma",
+      "fazla çalışma ücreti",
+      "normal çalışma saat ücreti",
+      "ücret"
+    ]
+  },
+  "Hamile işçi doğumdan önce ve sonra toplam kaç hafta izin kullanabilir?": {
+    "search_query": "kadın işçinin doğumdan önce ve doğumdan sonra çalıştırılmaması gereken süre, analık hâlinde izin",
+    "legal_terms": [
+      "kadın işçi",
+      "analık hâlinde çalışma",
+      "doğum izni",
+      "doğumdan önce ve sonra çalıştırılmama",
+      "gebelik"
+    ]
+  },
+  "İşçi hangi durumlarda iş sözleşmesini bildirim süresi beklemeden hemen feshedebilir?": {
+    "search_query": "işçinin haklı nedenle derhal fesih hakkı, iş sözleşmesinin bildirim süresine uyulmaksızın feshi",
+    "legal_terms": [
+      "haklı nedenle fesih",
+      "derhal fesih",
+      "iş sözleşmesinin feshi",
+      "bildirim süresi",
+      "işçi"
+    ]
+  },
+  "Haksız yere işten çıkarıldım, işe iade için kaç gün içinde arabulucuya başvurmalıyım?": {
+    "search_query": "geçersiz fesih nedeniyle işe iade talebiyle arabulucuya başvuru süresi, feshin bildirimi tebliğ tarihi",
+    "legal_terms": [
+      "geçersiz fesih",
+      "işe iade",
+      "arabulucuya başvuru",
+      "fesih bildirimi",
+      "tebliğ",
+      "hak düşürücü süre"
+    ]
+  },
+  "Maaşım zamanında yatmazsa çalışmayı bırakabilir miyim?": {
+    "search_query": "ücretin ödeme gününden itibaren ödenmemesi halinde işçinin iş görme borcunu yerine getirmekten kaçınması",
+    "legal_terms": [
+      "ücret",
+      "ücretin ödenmemesi",
+      "iş görme borcu",
+      "işçi",
+      "ödeme günü"
+    ]
+  },
+  "Gece çalışması en fazla kaç saat olabilir?": {
+    "search_query": "işçilerin gece çalışmalarının süresi sınırı gece döneminde çalışma süresi",
+    "legal_terms": [
+      "gece çalışması",
+      "gece dönemi",
+      "çalışma süresi",
+      "işçi"
+    ]
+  },
+  "Ev sahibi kirayı her yıl en fazla ne kadar artırabilir?": {
+    "search_query": "konut kirasında kira bedelinin belirlenmesi, yenilenen kira dönemlerinde kira bedeli artış sınırı",
+    "legal_terms": [
+      "kiraya veren",
+      "kira bedeli",
+      "kira bedelinin belirlenmesi",
+      "yenilenen kira dönemi",
+      "konut kirası"
+    ]
+  },
+  "Kiracı kirayı ödemezse ev sahibi sözleşmeyi nasıl feshedebilir?": {
+    "search_query": "kiracının kira bedelini ödememesi temerrüdü nedeniyle kiraya verenin kira sözleşmesini feshi ve süre verme",
+    "legal_terms": [
+      "kiracı",
+      "kiraya veren",
+      "kira bedeli",
+      "temerrüt",
+      "kira sözleşmesinin feshi",
+      "süre verme"
+    ]
+  },
+  "Ev kiralarken depozito en fazla kaç aylık kira olabilir?": {
+    "search_query": "konut kiralarında kiracının verebileceği güvence bedelinin azami miktarı ve kira bedeli ile sınırı",
+    "legal_terms": [
+      "konut kirası",
+      "güvence",
+      "güvence bedeli",
+      "kira bedeli",
+      "kiracı"
+    ]
+  },
+  "Bir alacak kaç yıl sonra zamanaşımına uğrar?": {
+    "search_query": "alacak zamanaşımı süresi ve zamanaşımının başlangıcı",
+    "legal_terms": [
+      "alacak",
+      "zamanaşımı",
+      "zamanaşımı süresi"
+    ]
+  },
+  "Birine kusurlu ve hukuka aykırı şekilde zarar veren kişi tazmin etmek zorunda mı?": {
+    "search_query": "kusurlu ve hukuka aykırı bir fiille başkasına zarar veren kişinin zararı giderim yükümlülüğü, haksız fiil sorumluluğu",
+    "legal_terms": [
+      "kusur",
+      "hukuka aykırılık",
+      "zarar",
+      "giderim yükümlülüğü",
+      "haksız fiil",
+      "tazminat"
+    ]
+  },
+  "Evli biri kefil olurken eşinin izni gerekir mi?": {
+    "search_query": "evli kişinin kefil olması için eşin yazılı rızası gerekliliği kefalet sözleşmesi",
+    "legal_terms": [
+      "kefalet sözleşmesi",
+      "eşin rızası",
+      "yazılı rıza",
+      "kefil"
+    ]
+  },
+  "Satın aldığım üründe sonradan gizli bir ayıp çıktı, satıcıya karşı hangi haklarım var?": {
+    "search_query": "satılanın gizli ayıbı halinde alıcının seçimlik hakları, sözleşmeden dönme, bedelden indirim, ücretsiz onarım, ayıpsız misliyle değiştirme",
+    "legal_terms": [
+      "gizli ayıp",
+      "ayıplı mal",
+      "seçimlik haklar",
+      "sözleşmeden dönme",
+      "bedelden indirim",
+      "ücretsiz onarım",
+      "ayıpsız misliyle değiştirme",
+      "satıcının ayıptan sorumluluğu"
+    ]
+  },
+  "Eşim beni aldattı, bu boşanma sebebi olur mu?": {
+    "search_query": "eşin zina yapması nedeniyle boşanma davası açılması",
+    "legal_terms": [
+      "zina",
+      "boşanma",
+      "boşanma sebebi",
+      "eş"
+    ]
+  },
+  "Türkiye'de kaç yaşında evlenilebilir?": {
+    "search_query": "evlenme ehliyeti için yaş sınırı, olağanüstü durumlarda hâkim izniyle evlenme ve yasal temsilci izni",
+    "legal_terms": [
+      "evlenme ehliyeti",
+      "evlenme yaşı",
+      "hâkim izni",
+      "yasal temsilci izni",
+      "ayırt etme gücü"
+    ]
+  },
+  "Evlilikte mal paylaşımında kanuni mal rejimi nedir?": {
+    "search_query": "eşler arasında yasal mal rejimi edinilmiş mallara katılma rejimi ve mal rejiminin tasfiyesi",
+    "legal_terms": [
+      "yasal mal rejimi",
+      "edinilmiş mallara katılma",
+      "mal rejiminin tasfiyesi",
+      "eşler"
+    ]
+  },
+  "Mirasta saklı paylı mirasçılar kimlerdir?": {
+    "search_query": "saklı paylı mirasçılar ve saklı pay oranları mirasbırakanın altsoyu ana babası sağ kalan eşi",
+    "legal_terms": [
+      "saklı pay",
+      "saklı paylı mirasçı",
+      "mirasbırakan",
+      "altsoy",
+      "sağ kalan eş"
+    ]
+  },
+  "Kaç yaşında reşit olunur?": {
+    "search_query": "erginlik yaşı ve ergin olma koşulları",
+    "legal_terms": [
+      "erginlik",
+      "ergin",
+      "erginlik yaşı"
+    ]
+  },
+  "Kişisel verilerde açık rıza ne demek?": {
+    "search_query": "kişisel verilerin işlenmesinde açık rıza tanımı, belirli bir konuya ilişkin bilgilendirilmeye dayanan özgür iradeyle açıklanan rıza",
+    "legal_terms": [
+      "kişisel veri",
+      "açık rıza",
+      "kişisel verilerin işlenmesi",
+      "ilgili kişi",
+      "bilgilendirme"
+    ]
+  },
+  "Bir şirket müşterilerinin kişisel verilerini yurt dışındaki sunuculara aktarabilir mi?": {
+    "search_query": "kişisel verilerin yurt dışına aktarılması şartları veri sorumlusu ilgili kişinin açık rızası yeterli koruma",
+    "legal_terms": [
+      "kişisel veri",
+      "yurt dışına aktarılması",
+      "veri sorumlusu",
+      "ilgili kişi",
+      "açık rıza",
+      "yeterli koruma"
+    ]
+  },
+  "Bir şirketin hakkımda hangi verileri tuttuğunu öğrenme hakkım var mı?": {
+    "search_query": "ilgili kişinin veri sorumlusuna başvurarak kişisel verilerinin işlenip işlenmediğini öğrenme ve bilgi talep etme hakkı",
+    "legal_terms": [
+      "ilgili kişi",
+      "veri sorumlusu",
+      "kişisel veri",
+      "kişisel verilerin işlenmesi",
+      "bilgi talep etme",
+      "başvuru hakkı"
+    ]
+  },
+  "Sağlık ve din bilgisi gibi hassas veriler hangi şartlarda işlenebilir?": {
+    "search_query": "özel nitelikli kişisel verilerin sağlık ve din verilerinin işlenme şartları açık rıza",
+    "legal_terms": [
+      "özel nitelikli kişisel veri",
+      "kişisel verilerin işlenmesi",
+      "sağlık verisi",
+      "din",
+      "açık rıza",
+      "işlenme şartları"
+    ]
+  },
+  "İnternetten aldığım ürünü kaç gün içinde iade edebilirim?": {
+    "search_query": "mesafeli sözleşmelerde tüketicinin cayma hakkı süresi ve malın teslimi",
+    "legal_terms": [
+      "mesafeli sözleşme",
+      "cayma hakkı",
+      "tüketici",
+      "cayma süresi",
+      "malın teslimi"
+    ]
+  },
+  "Yeni aldığım buzdolabının garanti süresi en az kaç yıl olmalı?": {
+    "search_query": "tüketiciye satılan malın garanti belgesi kapsamında asgari garanti süresi",
+    "legal_terms": [
+      "garanti belgesi",
+      "garanti süresi",
+      "tüketici",
+      "satıcı",
+      "üretici"
+    ]
+  },
+  "Anonim şirket tek bir kişiyle kurulabilir mi?": {
+    "search_query": "anonim şirketin tek pay sahibi ile kurulması ve kurucuların sayısı",
+    "legal_terms": [
+      "anonim şirket",
+      "tek pay sahipli şirket",
+      "kurucu",
+      "pay sahibi",
+      "şirketin kuruluşu"
+    ]
+  },
+  "Limited şirket kurmak için en az ne kadar sermaye gerekir?": {
+    "search_query": "limited şirket kuruluşunda esas sermaye asgari tutarı",
+    "legal_terms": [
+      "limited şirket",
+      "esas sermaye",
+      "kuruluş",
+      "asgari esas sermaye"
+    ]
+  },
+  "Çeki bankaya kaç gün içinde ibraz etmem gerekir?": {
+    "search_query": "çekin muhatap bankaya ibraz süresi",
+    "legal_terms": [
+      "çek",
+      "ibraz süresi",
+      "muhatap banka",
+      "ibraz"
+    ]
+  }
+}

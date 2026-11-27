@@ -1,0 +1,35 @@
+{"id": "q01", "question": "Deneme süresi en fazla kaç ay olabilir?", "gold": ["İşK m.15"]}
+{"id": "q02", "question": "Bir yılını doldurmuş işçi kaç gün yıllık izin hak eder?", "gold": ["İşK m.53"]}
+{"id": "q03", "question": "Haftada en fazla kaç saat çalıştırılabilirim?", "gold": ["İşK m.63"]}
+{"id": "q04", "question": "İşveren beni işten çıkarmadan kaç hafta önce haber vermek zorunda?", "gold": ["İşK m.17"]}
+{"id": "q05", "question": "Fazla mesai saatleri için ücret yüzde kaç zamlı ödenir?", "gold": ["İşK m.41"]}
+{"id": "q06", "question": "Hamile işçi doğumdan önce ve sonra toplam kaç hafta izin kullanabilir?", "gold": ["İşK m.74"]}
+{"id": "q07", "question": "İşçi hangi durumlarda iş sözleşmesini bildirim süresi beklemeden hemen feshedebilir?", "gold": ["İşK m.24"]}
+{"id": "q08", "question": "Haksız yere işten çıkarıldım, işe iade için kaç gün içinde arabulucuya başvurmalıyım?", "gold": ["İşK m.20"]}
+{"id": "q09", "question": "Maaşım zamanında yatmazsa çalışmayı bırakabilir miyim?", "gold": ["İşK m.34"]}
+{"id": "q10", "question": "Gece çalışması en fazla kaç saat olabilir?", "gold": ["İşK m.69"]}
+{"id": "q11", "question": "Ev sahibi kirayı her yıl en fazla ne kadar artırabilir?", "gold": ["TBK m.344"]}
+{"id": "q12", "question": "Kiracı kirayı ödemezse ev sahibi sözleşmeyi nasıl feshedebilir?", "gold": ["TBK m.315"]}
+{"id": "q13", "question": "Ev kiralarken depozito en fazla kaç aylık kira olabilir?", "gold": ["TBK m.342"]}
+{"id": "q14", "question": "Bir alacak kaç yıl sonra zamanaşımına uğrar?", "gold": ["TBK m.146"]}
+{"id": "q15", "question": "Birine kusurlu ve hukuka aykırı şekilde zarar veren kişi tazmin etmek zorunda mı?", "gold": ["TBK m.49"]}
+{"id": "q16", "question": "Evli biri kefil olurken eşinin izni gerekir mi?", "gold": ["TBK m.584"]}
+{"id": "q17", "question": "Satın aldığım üründe sonradan gizli bir ayıp çıktı, satıcıya karşı hangi haklarım var?", "gold": ["TKHK m.11", "TBK m.227"]}
+{"id": "q18", "question": "Eşim beni aldattı, bu boşanma sebebi olur mu?", "gold": ["TMK m.161"]}
+{"id": "q19", "question": "Türkiye'de kaç yaşında evlenilebilir?", "gold": ["TMK m.124"]}
+{"id": "q20", "question": "Evlilikte mal paylaşımında kanuni mal rejimi nedir?", "gold": ["TMK m.202"]}
+{"id": "q21", "question": "Mirasta saklı paylı mirasçılar kimlerdir?", "gold": ["TMK m.506"]}
+{"id": "q22", "question": "Kaç yaşında reşit olunur?", "gold": ["TMK m.11"]}
+{"id": "q23", "question": "Kişisel verilerde açık rıza ne demek?", "gold": ["KVKK m.3"]}
+{"id": "q24", "question": "Bir şirket müşterilerinin kişisel verilerini yurt dışındaki sunuculara aktarabilir mi?", "gold": ["KVKK m.9"]}
+{"id": "q25", "question": "Bir şirketin hakkımda hangi verileri tuttuğunu öğrenme hakkım var mı?", "gold": ["KVKK m.11"]}
+{"id": "q26", "question": "Sağlık ve din bilgisi gibi hassas veriler hangi şartlarda işlenebilir?", "gold": ["KVKK m.6"]}
+{"id": "q27", "question": "İnternetten aldığım ürünü kaç gün içinde iade edebilirim?", "gold": ["TKHK m.48"]}
+{"id": "q28", "question": "Yeni aldığım buzdolabının garanti süresi en az kaç yıl olmalı?", "gold": ["TKHK m.56"]}
+{"id": "q29", "question": "Anonim şirket tek bir kişiyle kurulabilir mi?", "gold": ["TTK m.338"]}
+{"id": "q30", "question": "Limited şirket kurmak için en az ne kadar sermaye gerekir?", "gold": ["TTK m.580"]}
+{"id": "q31", "question": "Çeki bankaya kaç gün içinde ibraz etmem gerekir?", "gold": ["TTK m.796"]}
+{"id": "u01", "question": "Trafik cezasına nasıl itiraz edilir?", "gold": []}
+{"id": "u02", "question": "Gelir vergisi beyannamesi hangi ay verilir?", "gold": []}
+{"id": "u03", "question": "Ehliyet almak için kaç yaşında olmak gerekir?", "gold": []}
+{"id": "u04", "question": "Askerlik yoklaması kaç yaşında yapılır?", "gold": []}

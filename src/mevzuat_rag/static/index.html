@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mevzuat Asistanı — kaynak gösteren kanun arama</title>
+<meta name="description" content="Türk kanunları üzerinde, her cevabı kanun maddesine dayandıran soru-cevap.">
+<style>
+  :root {
+    --bg: #f7f6f2; --surface: #ffffff; --text: #1d1d1b; --muted: #6b6a64;
+    --line: #e3e1d9; --accent: #8a2c1d; --accent-soft: #f4e7e3; --quote: #faf8f3;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513; --surface: #1f1e1b; --text: #ecebe6; --muted: #a09e96;
+      --line: #34322d; --accent: #e08a74; --accent-soft: #3a2621; --quote: #24221f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 80px; }
+  header h1 { font: 600 34px/1.15 var(--serif); margin: 0 0 8px; letter-spacing: -0.01em; }
+  header p { color: var(--muted); margin: 0 0 28px; }
+  form { display: flex; gap: 10px; }
+  textarea {
+    flex: 1; resize: none; min-height: 52px; max-height: 160px; padding: 14px 16px;
+    font: inherit; color: inherit; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 10px; outline: none;
+  }
+  textarea:focus { border-color: var(--accent); }
+  button.ask {
+    padding: 0 22px; border: 0; border-radius: 10px; background: var(--accent); color: #fff;
+    font: 600 15px var(--sans); cursor: pointer;
+  }
+  button.ask:disabled { opacity: .5; cursor: wait; }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .examples button {
+    border: 1px solid var(--line); background: transparent; color: var(--muted);
+    border-radius: 999px; padding: 5px 12px; font: 13px var(--sans); cursor: pointer;
+  }
+  .examples button:hover { color: var(--text); border-color: var(--muted); }
+  #result { margin-top: 36px; }
+  .status { color: var(--muted); display: flex; align-items: center; gap: 10px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1s infinite alternate; }
+  @keyframes pulse { from { opacity: .25 } to { opacity: 1 } }
+  .error { color: var(--accent); }
+  .answer {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px 24px; font: 18px/1.7 var(--serif);
+  }
+  .answer p { margin: 0 0 12px; } .answer p:last-child { margin: 0; }
+  .answer.not-found { font-family: var(--sans); font-size: 16px; color: var(--muted); }
+  sup button {
+    border: 0; background: var(--accent-soft); color: var(--accent); border-radius: 4px;
+    font: 600 11px var(--sans); padding: 1px 5px; margin-left: 2px; cursor: pointer;
+  }
+  sup button[aria-expanded="true"] { background: var(--accent); color: #fff; }
+  .quote {
+    display: block; margin: 8px 0 4px; padding: 10px 14px; background: var(--quote);
+    border-left: 3px solid var(--accent); font: 14px/1.55 var(--sans); color: var(--text);
+  }
+  .quote b { color: var(--accent); }
+  h2 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 28px 0 10px; }
+  ol.sources { margin: 0; padding: 0; list-style: none; }
+  ol.sources li { padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; gap: 12px; }
+  ol.sources .n { font: 600 12px var(--sans); color: var(--accent); min-width: 22px; padding-top: 3px; }
+  ol.sources a { color: var(--text); text-decoration: none; font-weight: 600; }
+  ol.sources a:hover { text-decoration: underline; }
+  ol.sources q { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+  details { margin-top: 18px; color: var(--muted); font-size: 14px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { color: inherit; }
+  @media (max-width: 560px) {
+    main { padding-top: 32px; } header h1 { font-size: 28px; }
+    form { flex-direction: column; } button.ask { height: 46px; }
+    textarea { min-height: 80px; } /* the example placeholder wraps to two lines */
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mevzuat Asistanı</h1>
+    <p>Türk kanunları hakkında sorunuzu günlük dille sorun. Her cevap, dayandığı kanun maddesinden alıntıyla gelir; kanunlarda cevap yoksa bunu söyler.</p>
+  </header>
+
+  <form id="form">
+    <textarea id="q" rows="1" maxlength="300" placeholder="Örn. Deneme süresi en fazla kaç ay olabilir?" required></textarea>
+    <button class="ask" id="ask" type="submit">Sor</button>
+  </form>
+  <div class="examples" id="examples"></div>
+
+  <section id="result" aria-live="polite"></section>
+
+  <footer>
+    Kapsam: İş Kanunu, Türk Borçlar Kanunu, Türk Medeni Kanunu, KVKK, Tüketicinin Korunması Hakkında Kanun,
+    Türk Ticaret Kanunu (metinler: mevzuat.gov.tr). Bu bir kişisel projedir; verilen bilgiler hukuki danışmanlık değildir.
+    <a href="https://github.com/" id="repo">Kaynak kod ve değerlendirme</a>
+  </footer>
+</main>
+
+<script>
+const EXAMPLES = [
+  "İnternetten aldığım ürünü kaç gün içinde iade edebilirim?",
+  "Maaşım zamanında yatmazsa çalışmayı bırakabilir miyim?",
+  "Ev sahibi kirayı her yıl en fazla ne kadar artırabilir?",
+  "Kişisel verilerde açık rıza ne demek?",
+];
+const $ = (id) => document.getElementById(id);
+const form = $("form"), input = $("q"), btn = $("ask"), out = $("result");
+
+for (const ex of EXAMPLES) {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = ex;
+  b.onclick = () => { input.value = ex; form.requestSubmit(); };
+  $("examples").append(b);
+}
+
+input.addEventListener("input", () => { input.style.height = "auto"; input.style.height = input.scrollHeight + "px"; });
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); }
+});
+
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// Model text -> safe HTML: escape first, then the little markdown it uses, then [n] -> citation buttons.
+function render(text) {
+  return esc(text).split(/\n{2,}/).map((para) => {
+    const html = para
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\n/g, "<br>")
+      .replace(/\[(\d+)\]/g, '<sup><button type="button" data-n="$1" aria-expanded="false">$1</button></sup>');
+    return `<p>${html}</p>`;
+  }).join("");
+}
+
+function show(data) {
+  const cites = data.citations;
+  let html = `<div class="answer${data.not_found ? " not-found" : ""}">${render(data.answer)}</div>`;
+  if (cites.length) {
+    html += `<h2>Kaynaklar</h2><ol class="sources">` + cites.map((c, i) =>
+      `<li><span class="n">[${i + 1}]</span><div><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.citation)}</a>` +
+      `<q>${esc(c.cited_text.trim())}</q></div></li>`).join("") + `</ol>`;
+  }
+  html += `<details><summary>Bulunan maddeler (${data.sources.length})</summary><p>` +
+    data.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.citation)}</a> ${esc(s.title)}`).join("<br>") +
+    `</p></details>`;
+  out.innerHTML = html;
+
+  // Clicking [n] shows the exact quoted span right under the sentence.
+  out.querySelectorAll("sup button").forEach((b) => {
+    b.onclick = () => {
+      const open = b.getAttribute("aria-expanded") === "true";
+      const next = b.closest("sup").nextElementSibling;
+      if (next && next.classList.contains("quote")) next.remove();
+      b.setAttribute("aria-expanded", String(!open));
+      if (!open) {
+        const c = cites[Number(b.dataset.n) - 1];
+        if (!c) return;
+        const q = document.createElement("span");
+        q.className = "quote";
+        q.innerHTML = `<b>${esc(c.citation)}</b> — “${esc(c.cited_text.trim())}”`;
+        b.closest("sup").after(q);
+      }
+    };
+  });
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const question = input.value.trim();
+  if (question.length < 5) return;
+  btn.disabled = true;
+  out.innerHTML = `<p class="status"><span class="dot"></span>İlgili maddeler aranıyor ve cevap yazılıyor… (≈10 sn)</p>`;
+  try {
+    const res = await fetch("/api/ask", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question }),
+    });
+    const data = await res.json().catch(() => null); // a proxy error page is not JSON
+    if (!res.ok || !data) {
+      const detail = data && data.detail;
+      throw new Error(
+        typeof detail === "string" ? detail
+        : res.status === 422 ? "Soru 5–300 karakter olmalı."
+        : "Sunucuda bir sorun oluştu, biraz sonra tekrar deneyin."
+      );
+    }
+    show(data);
+  } catch (err) {
+    out.innerHTML = `<p class="error">${esc(err.message || "Bir hata oluştu.")}</p>`;
+  } finally {
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
